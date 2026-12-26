@@ -1,0 +1,85 @@
+{
+  "source": "https://github.com/marwan191289-eng/crypto-strategy-tracker.git",
+  "source_type": "github",
+  "target": "web_app",
+  "first_build_scope": "frontend_only",
+  "capabilities": [
+    {
+      "capability": "application_code",
+      "source": "Expo React Native app with desk, coin record and rules screens",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Recreate all screens and strategy logic as a responsive TanStack web app."
+    },
+    {
+      "capability": "bundled_market_records",
+      "source": "Packed BTC and ETH four-hour candles from 2022 through November 2026",
+      "outcome": "preserve",
+      "status": "in_progress",
+      "next_action": "Copy the bundled candle dataset into the web app and verify computed records."
+    },
+    {
+      "capability": "external_market_data",
+      "source": "Binance public four-hour klines through data-api.binance.vision",
+      "outcome": "preserve",
+      "status": "in_progress",
+      "next_action": "Retain public live market reads with a visible fallback to bundled research data."
+    },
+    {
+      "capability": "language_preference",
+      "source": "AsyncStorage language preference with English, Arabic and Turkish dictionaries",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Store only interface preferences and research settings in browser storage through one module."
+    },
+    {
+      "capability": "database_schema_and_records",
+      "source": "No database or record export detected",
+      "outcome": "not_applicable",
+      "status": "not_applicable",
+      "next_action": "No backend setup in the first build; keep research data local."
+    },
+    {
+      "capability": "auth_identities_and_authorization",
+      "source": "No authentication, user records or authorization detected",
+      "outcome": "not_applicable",
+      "status": "not_applicable",
+      "next_action": "Do not add sign-in to this frontend-only build."
+    },
+    {
+      "capability": "uploaded_files",
+      "source": "No uploaded user files detected",
+      "outcome": "not_applicable",
+      "status": "not_applicable",
+      "next_action": "Use only bundled and public market data."
+    },
+    {
+      "capability": "payments_email_schedules_webhooks",
+      "source": "No payments, email, schedules, webhooks or public callbacks detected",
+      "outcome": "not_applicable",
+      "status": "not_applicable",
+      "next_action": "No action."
+    },
+    {
+      "capability": "secrets",
+      "source": "No user-owned credentials detected; METRO_CACHE_ROOT is platform metadata",
+      "outcome": "not_applicable",
+      "status": "not_applicable",
+      "next_action": "Do not request or copy credentials."
+    },
+    {
+      "capability": "cutover",
+      "source": "Mobile-only Expo implementation",
+      "outcome": "web_rebuild",
+      "status": "in_progress",
+      "next_action": "Build a web app rather than adding another native mobile artifact."
+    },
+    {
+      "capability": "verification",
+      "source": "Strategy tests, historical calculations and live-data behavior",
+      "outcome": "verify",
+      "status": "pending",
+      "next_action": "Run focused tests and exercise the running web app on desktop and mobile widths."
+    }
+  ]
+}

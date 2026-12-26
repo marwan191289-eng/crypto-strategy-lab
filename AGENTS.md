@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+- This is a web-only TanStack Start app; do not add Expo or React Native screens for this project.
+- Keep strategy calculations in pure `src/lib/strategy.ts` and `src/lib/optimizer.ts`; UI components must not duplicate trading rules.
+- Browser persistence goes through `src/lib/storage.ts` only in this frontend-only build; live Binance reads remain public and have a bundled-data fallback.
